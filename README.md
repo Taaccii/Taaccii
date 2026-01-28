@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Alex 👋
 
-<!--
-**Taaccii/Taaccii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Frontend Developer
 
-Here are some ideas to get you started:
+🚀 Learning web development through **The Odin Project**
+💻 Building projects daily to master HTML, CSS, and JavaScript 
+📍 Firenze, Italy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Learning
+- HTML5 & CSS
+- JavaScript (ES6+)
+- Git & GitHub
+
+**Tools:**
+- Git & GitHub
+- VS Code
+- Terminal / Bash
+- 
+**Next Up:**
+- React
+- TypeScript
+- Tailwind CSS
+
+### 📫 How to reach me
+- 📧 taccidev@gmail.com
+
+---
+
+⭐ Check out my pinned projects below!
