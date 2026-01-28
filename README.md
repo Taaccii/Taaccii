@@ -3,7 +3,9 @@
 ## Aspiring Frontend Developer
 
 🚀 Learning web development through **The Odin Project**
+
 💻 Building projects daily to master HTML, CSS, and JavaScript 
+
 📍 Firenze, Italy
 
 ### Currently Learning
